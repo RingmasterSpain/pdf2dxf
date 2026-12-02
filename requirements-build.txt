@@ -1,0 +1,5 @@
+# Para construir el instalador (empaquetado\construir.ps1). Probado con Python 3.14.6.
+-r requirements.txt
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
+# Además, fuera de Python: Inno Setup 6.7.3 (ISCC.exe)

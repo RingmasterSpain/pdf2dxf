@@ -1,0 +1,68 @@
+{NOMBRE} {VERSION}
+{SUBRAYADO}
+
+Qué es
+------
+Programa con ventana que convierte planos PDF vectoriales (Inventor, AutoCAD...) en DXF a
+escala real 1:1 en milímetros, en lote. Por cada plano deja el DXF, un informe de precisión
+(_informe.txt) y una vista previa (_preview.png). Si en el PC hay AutoCAD, puede generar
+también DWG (opcional).
+
+Solo sirve con PDF vectoriales con texto real (los que exporta un programa de CAD), no con
+planos escaneados. La precisión la limita el PDF (típicamente 1-3 mm en un plano a 1:100):
+sirve para revisar y como base de dibujo, no para fabricar directamente. Revisa siempre el
+informe de cada plano.
+
+Requisitos
+----------
+- Windows 10 u 11 de 64 bits.
+- Unos 150 MB libres en disco (más lo que ocupen los planos convertidos).
+  No hace falta instalar Python ni nada más.
+- Para planos A1 muy densos, mejor 8 GB de RAM (el programa puede usar 1 GB).
+
+Cómo instalar
+-------------
+1. Descomprime este ZIP.
+2. Doble clic en {NOMBRE_ARCHIVO}-Setup-{VERSION}.exe y sigue el asistente.
+   Por defecto se instala solo para tu usuario y no pide permisos de administrador
+   (en %LOCALAPPDATA%\Programs\{NOMBRE}). Si se quiere para todos los usuarios, el
+   asistente lo pregunta al principio (entonces sí pide administrador).
+3. Abre "{NOMBRE}" desde el menú Inicio o el acceso directo del escritorio.
+
+Si tenías instalada la versión 1.0.0 (que se llamaba "PDF a DWG"), esta la sustituye: se
+quitan el programa y los accesos directos antiguos, y las carpetas y opciones recordadas
+se copian a la configuración nueva la primera vez que abres el programa.
+
+Aviso de Windows SmartScreen
+----------------------------
+El instalador no está firmado digitalmente, así que la primera vez Windows puede mostrar
+"Windows protegió su PC". Pulsa "Más información" y luego "Ejecutar de todas formas".
+Algún antivirus también puede pedir confirmación por el mismo motivo.
+
+Cómo desinstalar
+----------------
+Configuración > Aplicaciones > "{NOMBRE}" > Desinstalar (o desde "Agregar o quitar
+programas"). Las carpetas y opciones recordadas (%APPDATA%\{CARPETA_CONFIG}) no se borran; si
+se quiere, se puede borrar esa carpeta a mano. Los DXF generados tampoco se tocan.
+
+Licencia y código fuente
+------------------------
+{COPYRIGHT}
+
+{NOMBRE} es software libre: puedes usarlo, estudiarlo, modificarlo y redistribuirlo según
+la licencia GNU Affero General Public License, versión 3 o posterior (AGPL-3.0-or-later).
+Se distribuye SIN NINGUNA GARANTÍA. El texto de la licencia (LICENSE) y las licencias de las
+bibliotecas que incluye (LICENCIAS-DE-TERCEROS.md y la carpeta "licencias") se instalan junto
+al programa; también se llega a ellas desde "Acerca de", abajo a la derecha en la ventana.
+
+Código fuente y descargas: {URL_PROYECTO}
+Versiones e instaladores:  {URL_DESCARGAS}
+
+Créditos
+--------
+- Idea, requisitos, dirección y pruebas con planos reales: David Losada.
+- Programador principal: Claude, la inteligencia artificial de Anthropic. La mayor parte
+  del código la escribieron agentes Claude Opus 5.5; Claude Fable 5.2 dirigió el trabajo,
+  lo revisó y verificó los resultados.
+- Bibliotecas de terceros: ver LICENCIAS-DE-TERCEROS.md.
+Es un proyecto personal de David Losada; no es un producto de Anthropic.

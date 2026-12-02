@@ -1,0 +1,29 @@
+# Resultados de conversiones (pueden contener planos de terceros: nunca al repositorio)
+salida/
+*.dwg
+*.bak
+*_dwg.scr
+
+# Construcción e instaladores (los instaladores se publican en "Releases", no en el repositorio)
+_build/
+build/
+dist/
+instalador/
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

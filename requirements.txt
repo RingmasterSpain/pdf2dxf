@@ -1,0 +1,10 @@
+# Dependencias directas (probado con Python 3.14.6 en Windows 10)
+pymupdf==1.28.2
+ezdxf==1.4.4
+numpy==2.5.1
+# La vista previa PNG (ezdxf.addons.drawing) importa Pillow aunque ezdxf no lo declare
+pillow==12.3.0
+# Dependencias que instala ezdxf (fijadas para un instalador reproducible)
+fonttools==4.65.0
+pyparsing==3.3.2
+typing_extensions==4.16.0

@@ -1,0 +1,11 @@
+# Texto con fin de línea normalizado; los scripts de Windows siempre con CRLF
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+
+# Binarios y archivos de ejemplo que deben quedar byte a byte
+*.pdf binary
+*.png binary
+*.ico binary
+*.dxf -text

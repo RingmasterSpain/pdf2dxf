@@ -1,0 +1,118 @@
+====================================================================================================
+INFORME pdf2dxf  -  planta_vivienda_ejemplo.pdf  (página 1 de 1)
+====================================================================================================
+Página: 420.0 x 297.0 mm de papel, rotación 0°
+Capas PDF (OCG): ninguna
+Grosor tomado como contorno (para trazos sin capa PDF reconocida): 1.42 pt
+Marco detectado: sí; regiones de cajetín/tablas pegadas al marco: 1
+
+ESCALA: 1:50 (mediana del consenso 50.000, redondeada)
+  Cotas lineales emparejadas con un par de flechas: 20
+  Escalas individuales: mín 50.00  p25 50.00  mediana 50.000  p75 50.00  máx 50.00
+  Dentro de ±2 % de la escala: 20 cotas, mediana 50.000, desv. típica 0.000
+  Factor aplicado: 1 pt de PDF = 17.6389 mm reales (1 mm de papel = 50.000 mm reales)
+
+ENTIDADES EN EL DXF (capa / tipo / número):
+  0        LINE         66
+  FINA     ARC           4
+  FINA     LINE         19
+  MARCO    LINE         19
+  MARCO    TEXT          5
+  TEXTO    TEXT          8
+  cota     LINE         47
+  cota     SOLID        46
+  cota     TEXT         10
+  cota_no_ajustada TEXT         13
+  TOTAL 237
+
+CURVAS BÉZIER: 4 en total
+  convertidas en arco/círculo: 4  -> 4 entidades ARC/CIRCLE (0 grupos de varias Bézier fusionados)
+  casi rectas -> LINE:         0
+  no circulares -> SPLINE:     0  -> 0 entidades SPLINE
+  arcos no contiguos del mismo círculo reajustados juntos: 0 grupos
+Segmentos rectos: 164 -> 151 tras fusionar 13 uniones colineales
+
+COTAS LINEALES (nominal = texto del plano; medido = distancia en el DXF convertido, mm reales)
+  'flechas'   = distancia entre las puntas de flecha de la línea de cota
+  'geometría' = distancia, en la dirección de la cota, entre los puntos de la capa 0 a los que
+                llegan las líneas de referencia ('-' = no se encontró el punto de pieza)
+  esc.loc = escala que implica esa cota sola; '*' = error entre flechas > 2 % del valor y > 5 mm
+            (otra escala, p. ej. un detalle, o emparejado texto-flechas erróneo): se lista pero
+            no entra en el resumen
+  texto              nominal    flechas      err  geometría      err  esc.loc  posición X,Y del texto (mm)
+  1200                1200.0     1200.0     -0.0     1200.0     -0.0    50.00       5350, 12756
+  600                  600.0      600.0     -0.0      600.0     -0.0    50.00       6250, 12756
+  2400                2400.0     2400.0     -0.0     2400.0     -0.0    50.00       7750, 12756
+  1800                1800.0     1800.0     -0.0     1800.0     -0.0    50.00       9850, 12756
+  2500                2500.0     2500.0      0.0     2500.0      0.0    50.00      12000, 12756
+  1800                1800.0     1800.0     -0.0     1800.0      0.0    50.00      14150, 12756
+  1700                1700.0     1700.0      0.0     1700.0     -0.0    50.00      15900, 12756
+  3500                3500.0     3500.0      0.0     3500.0      0.0    50.00      17194, 10350
+  2500                2500.0     2500.0     -0.0          -        -    50.00       6300, 10206
+  4500                4500.0     4500.0     -0.0     4500.0      0.0    50.00       4094, 9850
+  6700                6700.0     6700.0     -0.0          -        -    50.00       8400, 8406
+  2000                2000.0     2000.0     -0.0     2000.0     -0.0    50.00       4094, 6600
+  4500                4500.0     4500.0     -0.0     4500.0     -0.0    50.00      17194, 6350
+  4600                4600.0     4600.0      0.0          -        -    50.00      14150, 5406
+  1500                1500.0     1500.0     -0.0     1500.0     -0.0    50.00       4094, 4850
+  3200                3200.0     3200.0     -0.0     3200.0     -0.0    50.00       6350, 3656
+  1000                1000.0     1000.0      0.0     1000.0     -0.0    50.00       8450, 3656
+  4300                4300.0     4300.0     -0.0     4300.0      0.0    50.00      11100, 3656
+  1800                1800.0     1800.0     -0.0     1800.0      0.0    50.00      14150, 3656
+  1700                1700.0     1700.0      0.0     1700.0     -0.0    50.00      15900, 3656
+
+RADIOS Y DIÁMETROS (medido = radio o diámetro del ARC/CIRCLE de capa 0 sobre el que apoya la flecha)
+  nBéz = nº de Bézier fusionadas en esa entidad; 'cN' = radio reajustado junto con otros N-1 tramos
+  no contiguos del mismo círculo; '*' = error > 2 % y > 5 mm (otra escala o emparejado erróneo)
+  texto              nominal     medido      err    err %   nBéz entidad  posición X,Y del texto (mm)
+
+AJUSTE DE LA GEOMETRÍA (capa 0) A LOS VALORES NOMINALES DE LAS COTAS
+  Tope de desplazamiento por vértice: 0.150 pt de papel = 2.65 mm reales
+  Piezas/vistas ajustadas: 6  (vértices en ellas: 55)
+  Cotas lineales aplicadas: 10   cotas R/Ø aplicadas: 0 (en 0 arcos/círculos; un radio con ranuras se aplica a todos sus tramos)   descartadas: 10
+  Desplazamiento de vértices (todos los de piezas ajustadas, n=55; se mueven 55):
+    mediana 0.0000 pt = 0.00 mm   p95 0.0000 pt = 0.00 mm   máx 0.0000 pt = 0.00 mm
+  Comprobación sobre la geometría ajustada (error < 0,01 mm): cotas lineales 10 de 10 (máx 1.8e-12 mm); arcos/círculos con R/Ø nominal 0 de 0 (máx 0.0e+00 mm)
+  Extremos sueltos en capa 0: antes del ajuste 2, después 2
+  Errores |medido - nominal| (mm), ANTES -> DESPUÉS del ajuste:
+    lineales sobre geometría   antes:   n=  17  mediana   0.00  p95   0.00  máx    0.00
+                               después: n=  17  mediana   0.00  p95   0.00  máx    0.00
+    radios R                   antes:   sin datos
+                               después: sin datos
+    diámetros Ø                antes:   sin datos
+                               después: sin datos
+  (las cotas 'entre flechas' no cambian: las líneas de cota no se mueven)
+  'Después' se vuelve a medir buscando de nuevo el punto de pieza. En 0 cotas aplicadas ese punto
+  no es el usado en el ajuste (p. ej. el centro de un arco que no se pudo fijar) y la medida difiere:
+  COTAS DESCARTADAS PARA EL AJUSTE (su texto va a la capa cota_no_ajustada):
+    1800                1800.0  en X    9850, Y   12756 mm: une dos piezas/vistas distintas
+    1800                1800.0  en X   14150, Y   12756 mm: une dos piezas/vistas distintas
+    3500                3500.0  en X   17194, Y   10350 mm: une dos piezas/vistas distintas
+    2500                2500.0  en X    6300, Y   10206 mm: no se encontró el punto de pieza al que llegan las líneas de referencia
+    6700                6700.0  en X    8400, Y    8406 mm: no se encontró el punto de pieza al que llegan las líneas de referencia
+    2000                2000.0  en X    4094, Y    6600 mm: une dos piezas/vistas distintas
+    4500                4500.0  en X   17194, Y    6350 mm: une dos piezas/vistas distintas
+    4600                4600.0  en X   14150, Y    5406 mm: no se encontró el punto de pieza al que llegan las líneas de referencia
+    1000                1000.0  en X    8450, Y    3656 mm: une dos piezas/vistas distintas
+    1800                1800.0  en X   14150, Y    3656 mm: une dos piezas/vistas distintas
+
+RESUMEN DE ERRORES |medido - nominal| en mm reales (DESPUÉS del ajuste a cotas)
+  Cotas lineales emparejadas: 20; coherentes (error <= máx(2 %, 5 mm)): 20; excluidas (*): 0
+  lineales, entre puntas de flecha             n=  20  mediana    0.00  p95    0.00  máx     0.00 mm
+  lineales, sobre geometría de pieza (capa 0)  n=  17  mediana    0.00  p95    0.00  máx     0.00 mm
+  Radios/diámetros emparejados: 0; coherentes: 0; excluidos (*): 0
+  radios R (arco ajustado)                     sin datos
+  diámetros Ø (círculo ajustado)               sin datos
+  Referencia: la resolución de coordenadas del PDF es ~0,04 pt = 0.7 mm reales a esta escala.
+
+ZONAS A OTRA ESCALA MARCADAS EN EL DXF (capa AVISOS: rectángulo + texto):
+  ninguna
+
+EXTREMOS SUELTOS EN LA CAPA 0 (extremo que no coincide con el de otra entidad):
+  antes del cierre: 2   cerrados (tolerancia 0.1 pt de papel = 1.76 mm reales): 0   después: 2
+  de los que quedan, 2 son uniones en T (el extremo cae sobre otra entidad) y 0 no tocan nada
+  posición X, Y (mm)             al extremo más   a la entidad más
+                                   cercano (mm)       cercana (mm)
+       16450.0, 11800.0                 300.00               0.00
+       16450.0, 4400.0                  300.00               0.00
+
