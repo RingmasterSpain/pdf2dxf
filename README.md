@@ -17,8 +17,8 @@ genera el programa, dibujado con los colores de sus capas.*
 
 **Sirve para:**
 
-- Pasar a DXF, en lote, planos que solo tienes en PDF, con la geometría en milímetros reales:
-  las medidas que tomes en el CAD son las del objeto, no las del papel.
+- Pasar a DXF, en lote, planos que se crearon desde las aplicaciones y del que solo tienes en PDF,
+  con la geometría en milímetros reales: las medidas que tomes en el CAD son las del objeto, no las del papel.
 - Usar el resultado como base de dibujo o para revisar medidas, sabiendo cuánto se puede fiar
   uno de cada cota: el informe compara cada cota del plano con lo que mide el DXF.
 
