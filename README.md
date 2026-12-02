@@ -62,6 +62,11 @@ Descarga el instalador de la página de versiones del proyecto:
 
 ## Uso con la ventana
 
+![La ventana de PDF a DXF después de convertir dos planos](ejemplos/ventana.png)
+
+*La ventana después de convertir dos planos: en el de ejemplo ha deducido la escala 1:50; en el
+otro, una vista 3D, no ha podido y lo avisa.*
+
 1. **Carpeta raíz de los PDF** (*Examinar…*, o escribirla y pulsar Intro): la lista de la
    izquierda muestra los planos que contiene, con su subcarpeta (primero los de la raíz).
    *Incluir subcarpetas* mira también dentro de las subcarpetas; *Filtrar* deja ver solo los
